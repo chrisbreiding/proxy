@@ -43,7 +43,7 @@
     "debug": "^4.4.3",
     "deep-equal": "^2.2.3",
     "express": "^5.2.1",
-    "express-handlebars": "^9.0.1",
+    "express-handlebars": "^9.0.6",
     "firebase-admin": "^13.10.0",
     "fs-extra": "^11.3.5",
     "google-auth-library": "^10.7.0",
